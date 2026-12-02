@@ -1821,3 +1821,10 @@ Body: Session created. Teams join link included.
 Is online meeting: Yes
 Online meeting provider: teamsForBusiness
 Show as: Busy
+
+
+
+
+
+
+Hi, sorry for the delayed reply here—I wasn't checking Teams while taking care of my mom. Thanks for checking in! I'm back online now, so please let me know if anything needs my attention.
